@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Quiz Challenge</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="home-page" class="page active-page">
+        <h1 class="title" id="interactive-title">AI Quiz Challenge ✨</h1>
+        <div class="slogan-frame">
+            <p>Learn, Play, Win</p>
+        </div>
+        <div class="input-container">
+            <label for="username-input">Enter your name</label>
+            <input type="text" id="username-input" placeholder="Your name here...">
+        </div>
+        
+        <button id="music-toggle-btn" class="main-btn">Play Background Music</button>
+        <button id="mute-toggle-btn" class="main-btn">Mute All Sounds</button>
+        
+        <button id="start-btn" class="main-btn">Start Quiz</button>
+    </div>
+
+    <div id="quiz-page" class="page">
+        <div class="header">
+            <span id="welcome-message"></span>
+            <span id="level-display"></span>
+        </div>
+        <div class="progress-container">
+            <div id="progress-bar-container">
+                <div id="progress-bar-fill"></div>
+            </div>
+            <span id="question-count"></span>
+        </div>
+        
+        <div class="timer-container">
+            <span id="timer-text">Time left: <span id="timer"></span>s</span>
+        </div>
+        
+        <div class="question-container">
+            <h2 id="question"></h2>
+            <div class="options-container">
+                <button class="option-btn" data-option="0"></button>
+                <button class="option-btn" data-option="1"></button>
+                <button class="option-btn" data-option="2"></button>
+                <button class="option-btn" data-option="3"></button>
+            </div>
+        </div>
+        <div class="feedback-container">
+            <p id="feedback-text"></p>
+            <p id="correct-answer-text"></p>
+        </div>
+        <div class="navigation-container">
+            <button id="next-btn" class="nav-btn">Next</button>
+        </div>
+    </div>
+
+    <div id="level-complete-page" class="page">
+        <h2 id="end-level-message">Level Complete!</h2>
+        <p id="level-score-display"></p>
+        <div class="fact-container">
+            <h3>Engineering Fact</h3>
+            <p id="engineering-fact"></p>
+        </div>
+        <button id="next-level-btn" class="main-btn">Go to Next Level</button>
+    </div>
+
+    <div id="result-page" class="page">
+        <h2 id="result-username-display"></h2>
+        <h3 id="result-message"></h3>
+        <p id="total-score-display"></p>
+        <div class="badge-container">
+            <img id="badge-image" src="" alt="Achievement Badge">
+        </div>
+        <div class="leaderboard-container">
+            <h3>Leaderboard</h3>
+            <ul id="leaderboard-list"></ul>
+        </div>
+        <div class="result-buttons">
+            <button id="restart-btn" class="main-btn">Restart</button>
+            <button id="share-btn" class="main-btn">Share</button>
+        </div>
+    </div>
+
+    <audio id="background-music" src="sounds/background.mp3" loop></audio>
+    <audio id="click-sound" src="sounds/click.mp3"></audio>
+    <audio id="correct-sound" src="sounds/correct.mp3"></audio>
+    <audio id="wrong-sound" src="sounds/wrong.mp3"></audio>
+    <audio id="rush-sound" src="sounds/rush.mp3"></audio>
+    <audio id="beep-sound" src="sounds/beep.mp3"></audio>
+    <audio id="clap-sound" src="sounds/clap.mp3"></audio>
+    <audio id="result-sound" src="sounds/result.mp3"></audio>
+    <audio id="fireworks-sound" src="sounds/fireworks.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
